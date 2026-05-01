@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Process Scheduler Analyzer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+
+  <header>
+    <h1>⚡ Process Scheduler Analyzer</h1>
+    <div class="controls">
+      <select id="algo">
+        <option value="fcfs">FCFS</option>
+        <option value="sjf">SJF</option>
+        <option value="rr">Round Robin</option>
+      </select>
+      <button onclick="loadProcesses()">Generate</button>
+      <button onclick="runScheduler()">Run</button>
+    </div>
+  </header>
+
+  <section class="dashboard">
+    <div class="card">
+      <h3>Processes</h3>
+      <pre id="processes"></pre>
+    </div>
+
+    <div class="card">
+      <h3>Results</h3>
+      <pre id="results"></pre>
+    </div>
+  </section>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
